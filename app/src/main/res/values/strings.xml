@@ -1,0 +1,45 @@
+<resources>
+    <string name="app_name">IR Pro</string>
+    <string name="add_widget">Add widget</string>
+    <string name="app_widget_description">Power button</string>
+    <string name="power_button">Power button</string>
+
+    <!-- Remote button content descriptions -->
+    <string name="cd_power">Power</string>
+    <string name="cd_source">Source / Input</string>
+    <string name="cd_mute">Mute</string>
+    <string name="cd_vol_up">Volume up</string>
+    <string name="cd_vol_down">Volume down</string>
+    <string name="cd_ch_up">Channel up</string>
+    <string name="cd_ch_down">Channel down</string>
+    <string name="cd_up">Up</string>
+    <string name="cd_down">Down</string>
+    <string name="cd_left">Left</string>
+    <string name="cd_right">Right</string>
+    <string name="cd_menu">Menu</string>
+    <string name="cd_home">Home</string>
+    <string name="cd_back">Back</string>
+    <string name="cd_lines">Guide</string>
+    <string name="cd_netflix">Netflix</string>
+    <string name="cd_youtube">YouTube</string>
+    <string name="cd_prime">Prime Video</string>
+    <string name="cd_play">Google Play</string>
+    <string name="cd_apps">Apps</string>
+    <string name="cd_guide">Guide / EPG</string>
+    <string name="cd_options">Options</string>
+    <string name="cd_subtitle">Subtitles</string>
+    <string name="cd_cc">Closed captions</string>
+    <string name="cd_usb">USB</string>
+    <string name="cd_media_prev">Previous</string>
+    <string name="cd_media_rewind">Rewind</string>
+    <string name="cd_media_play">Play</string>
+    <string name="cd_media_pause">Pause</string>
+    <string name="cd_media_forward">Fast forward</string>
+    <string name="cd_media_next">Next</string>
+    <string name="cd_media_stop">Stop</string>
+    <string name="cd_media_record">Record</string>
+    <string name="cd_red">Red</string>
+    <string name="cd_green">Green</string>
+    <string name="cd_yellow">Yellow</string>
+    <string name="cd_blue">Blue</string>
+</resources>
